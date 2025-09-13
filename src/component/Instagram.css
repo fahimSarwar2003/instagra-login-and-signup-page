@@ -1,0 +1,183 @@
+/* Main container */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fafafa;
+  font-family: Arial, sans-serif;
+}
+
+/* Wrapper */
+.auth-wrapper {
+  display: flex;
+  width: 900px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Left phone slideshow */
+.phone-section {
+  position: relative;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone-frame {
+  height: 600px;
+  position: relative;
+  z-index: 10;
+}
+
+.slideshow {
+  position: absolute;
+  top: 70px;
+  left: 105px;
+  width: 250px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Right section */
+.form-section {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Login box */
+.form-box {
+  border: 1px solid #dbdbdb;
+  background: #fff;
+  width: 350px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.form-box input {
+  width: 100%;
+  background: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  padding: 9px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.form-box input:focus {
+  outline: none;
+  border-color: #a8a8a8;
+}
+
+/* Buttons */
+.login-btn {
+  width: 100%;
+  background: #0095f6;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-btn:hover {
+  background: #007acc;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 15px 0;
+  color: #8e8e8e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.divider .line {
+  flex: 1;
+  height: 1px;
+  background: #dbdbdb;
+}
+
+.divider span {
+  margin: 0 10px;
+}
+
+/* Facebook button */
+.fb-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #385185;
+  font-weight: bold;
+  font-size: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.fb-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+/* Forgot password */
+.forgot {
+  font-size: 12px;
+  margin-top: 15px;
+  color: #00376b;
+  text-decoration: none;
+}
+
+/* Sign up box */
+.signup-box {
+  border: 1px solid #dbdbdb;
+  background: #fff;
+  width: 350px;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.signup-link {
+  color: #0095f6;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Download section */
+.download-section {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.download-links {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.download-links img {
+  height: 40px;
+}

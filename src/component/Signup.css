@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.auth-box {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 30px;
+  width: 350px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.instagram-logo {
+  font-family: 'Billabong', cursive;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  background: #fafafa;
+}
+
+.login-btn {
+  width: 100%;
+  background: #3897f0;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #3183d3;
+}
+
+.fb-btn {
+  color: #385185;
+  font-weight: bold;
+  margin: 10px 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.divider {
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  color: #8e8e8e;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #dbdbdb;
+  margin: 0 10px;
+}
+
+.forgot {
+  font-size: 12px;
+  color: #00376b;
+  text-decoration: none;
+}
+
+.get-app {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.store-buttons img {
+  height: 40px;
+  margin: 5px;
+}
